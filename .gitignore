@@ -1,0 +1,73 @@
+# Local secrets and environment overrides
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+**/node_modules/
+
+# User uploads and generated frontend output
+server/uploads/
+server/public/
+server/data/
+**/dist/
+**/build/
+**/out/
+**/bin/
+
+# Backups and database dumps
+**/backup/
+**/backups/
+**/dump/
+**/dumps/
+backup.sql
+dump.sql
+*.backup.sql
+*.dump.sql
+*.dump
+*.dump.gz
+*.dump.zst
+*.sql.gz
+*.sql.zip
+*.sql.zst
+*.bak
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Go binaries, profiles, and test artifacts
+server/*.exe
+server/blog-api
+server/blog-server
+server/server
+*.test
+*.prof
+coverage.out
+
+# Logs and caches
+*.log
+logs/
+.tmp/
+**/__pycache__/
+*.py[cod]
+**/.cache/
+**/.vite/
+**/.vitest/
+**/coverage/
+
+# Browser-test artifacts
+web/tests/screenshots/
+screenshots/
+playwright-report/
+test-results/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
